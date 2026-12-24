@@ -1,0 +1,7 @@
+numpy
+opencv-python
+
+# only for the notebook and the tests
+matplotlib
+jupyter
+pytest
